@@ -1,0 +1,1007 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Historia del Funcionamiento Familiar - Prevención de Adicciones</title>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            background: #f5f5f0;
+            color: #2c2c2c;
+            line-height: 1.8;
+            padding: 0;
+        }
+
+        /* HEADER ESTILO ARTÍCULO */
+        .article-header {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: white;
+            padding: 80px 40px;
+            text-align: center;
+            border-bottom: 5px solid #e94560;
+        }
+
+        .article-title {
+            font-size: 48px;
+            font-weight: bold;
+            margin-bottom: 20px;
+            line-height: 1.2;
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .article-subtitle {
+            font-size: 24px;
+            opacity: 0.9;
+            font-style: italic;
+            margin-bottom: 30px;
+            font-weight: 300;
+        }
+
+        .article-meta {
+            font-size: 14px;
+            opacity: 0.8;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* CONTENEDOR PRINCIPAL */
+        .story-container {
+            max-width: 900px;
+            margin: 60px auto;
+            background: white;
+            padding: 60px 80px;
+            box-shadow: 0 0 40px rgba(0,0,0,0.1);
+        }
+
+        /* SECCIONES DE LA HISTORIA */
+        .chapter {
+            margin-bottom: 60px;
+        }
+
+        .chapter-number {
+            font-size: 14px;
+            color: #e94560;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .chapter-title {
+            font-size: 36px;
+            color: #1a1a2e;
+            margin-bottom: 25px;
+            line-height: 1.3;
+            font-weight: bold;
+        }
+
+        .chapter-content {
+            font-size: 18px;
+            color: #444;
+            margin-bottom: 25px;
+        }
+
+        .chapter-content p {
+            margin-bottom: 20px;
+        }
+
+        /* CITAS DESTACADAS */
+        .pullquote {
+            font-size: 28px;
+            line-height: 1.4;
+            color: #1a1a2e;
+            font-style: italic;
+            font-weight: bold;
+            margin: 50px 0;
+            padding: 40px;
+            background: #fff9e6;
+            border-left: 8px solid #e94560;
+            position: relative;
+        }
+
+        .pullquote::before {
+            content: '"';
+            font-size: 80px;
+            color: #e94560;
+            opacity: 0.3;
+            position: absolute;
+            top: 20px;
+            left: 10px;
+        }
+
+        /* NÚMEROS DESTACADOS */
+        .stat-highlight {
+            display: inline-block;
+            background: linear-gradient(135deg, #e94560 0%, #ff6b6b 100%);
+            color: white;
+            padding: 8px 20px;
+            border-radius: 30px;
+            font-weight: bold;
+            font-size: 20px;
+            margin: 0 5px;
+        }
+
+        /* CAJAS INFORMATIVAS */
+        .infobox {
+            background: #f0f7ff;
+            border-left: 5px solid #4a90e2;
+            padding: 30px;
+            margin: 40px 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .infobox-title {
+            font-size: 20px;
+            font-weight: bold;
+            color: #1a1a2e;
+            margin-bottom: 15px;
+        }
+
+        .infobox p {
+            margin-bottom: 12px;
+            font-size: 16px;
+        }
+
+        .infobox.warning {
+            background: #fff3e0;
+            border-left-color: #ff9800;
+        }
+
+        .infobox.success {
+            background: #e8f5e9;
+            border-left-color: #4caf50;
+        }
+
+        .infobox.alert {
+            background: #ffebee;
+            border-left-color: #e94560;
+        }
+
+        /* LISTA NARRATIVA */
+        .narrative-list {
+            margin: 30px 0;
+            padding-left: 0;
+            list-style: none;
+        }
+
+        .narrative-list li {
+            margin-bottom: 20px;
+            padding-left: 50px;
+            position: relative;
+            font-size: 17px;
+        }
+
+        .narrative-list li::before {
+            content: "→";
+            position: absolute;
+            left: 15px;
+            color: #e94560;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        /* DATOS EN CONTEXTO */
+        .data-story {
+            background: #fafafa;
+            padding: 35px;
+            margin: 40px 0;
+            border-radius: 8px;
+            border-top: 3px solid #e94560;
+        }
+
+        .data-story-title {
+            font-size: 22px;
+            font-weight: bold;
+            color: #1a1a2e;
+            margin-bottom: 20px;
+        }
+
+        /* SECCIÓN DE VOCES */
+        .voices-section {
+            background: linear-gradient(135deg, #f5f5f0 0%, #e8e8e0 100%);
+            padding: 50px;
+            margin: 60px -80px;
+            text-align: center;
+        }
+
+        .voices-title {
+            font-size: 32px;
+            color: #1a1a2e;
+            margin-bottom: 40px;
+            font-weight: bold;
+        }
+
+        .voice-card {
+            background: white;
+            padding: 30px;
+            margin: 20px auto;
+            max-width: 700px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            text-align: left;
+        }
+
+        .voice-quote {
+            font-size: 20px;
+            font-style: italic;
+            color: #444;
+            margin-bottom: 15px;
+            line-height: 1.6;
+        }
+
+        .voice-attribution {
+            font-size: 14px;
+            color: #888;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* SISTEMA DE COMENTARIOS */
+        .comments-section {
+            margin-top: 80px;
+            padding: 40px;
+            background: #f9f9f9;
+            border-radius: 12px;
+            border: 2px solid #e0e0e0;
+        }
+
+        .comments-title {
+            font-size: 32px;
+            color: #1a1a2e;
+            margin-bottom: 30px;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        .comment-form {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            margin-bottom: 40px;
+        }
+
+        .comment-textarea {
+            width: 100%;
+            min-height: 120px;
+            padding: 15px;
+            font-size: 16px;
+            font-family: 'Georgia', 'Times New Roman', serif;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            resize: vertical;
+            margin-bottom: 15px;
+            transition: border-color 0.3s;
+        }
+
+        .comment-textarea:focus {
+            outline: none;
+            border-color: #e94560;
+        }
+
+        .comment-submit {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: white;
+            padding: 12px 40px;
+            font-size: 16px;
+            font-weight: bold;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .comment-submit:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(26, 26, 46, 0.4);
+        }
+
+        .comment-submit:active {
+            transform: translateY(0);
+        }
+
+        .comment-submit:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+
+        .comments-list {
+            margin-top: 30px;
+        }
+
+        .comment-item {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            border-left: 4px solid #e94560;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        .comment-date {
+            font-size: 12px;
+            color: #999;
+            margin-bottom: 8px;
+            font-style: italic;
+        }
+
+        .comment-text {
+            font-size: 16px;
+            color: #444;
+            line-height: 1.6;
+            white-space: pre-wrap;
+        }
+
+        .loading-message {
+            text-align: center;
+            padding: 20px;
+            color: #1a1a2e;
+            font-style: italic;
+        }
+
+        .error-message {
+            text-align: center;
+            padding: 20px;
+            color: #e94560;
+            font-style: italic;
+        }
+
+        .success-message {
+            text-align: center;
+            padding: 15px;
+            background: #e8f5e9;
+            color: #2e7d32;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            display: none;
+        }
+
+        .no-comments {
+            text-align: center;
+            padding: 30px;
+            color: #999;
+            font-style: italic;
+        }
+
+        /* PIE DE PÁGINA */
+        .story-footer {
+            margin-top: 80px;
+            padding-top: 40px;
+            border-top: 2px solid #ddd;
+            text-align: center;
+            color: #888;
+            font-size: 14px;
+        }
+
+        /* BARRA DE PROGRESO DE LECTURA */
+        .reading-progress {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 0%;
+            height: 5px;
+            background: #e94560;
+            z-index: 1000;
+            transition: width 0.1s;
+        }
+
+        /* GRÁFICOS INTEGRADOS */
+        .chart-narrative {
+            margin: 50px 0;
+            padding: 40px;
+            background: white;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+        }
+
+        .chart-intro {
+            font-size: 16px;
+            color: #666;
+            margin-bottom: 25px;
+            font-style: italic;
+        }
+
+        .chart-wrapper {
+            margin: 30px 0;
+        }
+
+        .chart-conclusion {
+            margin-top: 25px;
+            padding: 20px;
+            background: #f9f9f9;
+            border-left: 4px solid #e94560;
+            font-size: 16px;
+            color: #555;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .story-container {
+                padding: 40px 30px;
+                margin: 30px 20px;
+            }
+
+            .article-title {
+                font-size: 32px;
+            }
+
+            .chapter-title {
+                font-size: 28px;
+            }
+
+            .pullquote {
+                font-size: 22px;
+                padding: 25px;
+            }
+
+            .voices-section {
+                margin: 40px -30px;
+                padding: 30px 20px;
+            }
+        }
+
+        /* ANIMACIONES */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .chapter {
+            animation: fadeInUp 0.6s ease-out;
+        }
+
+        /* NUMERACIÓN VISUAL */
+        .step-number {
+            display: inline-block;
+            width: 40px;
+            height: 40px;
+            background: #e94560;
+            color: white;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 40px;
+            font-weight: bold;
+            margin-right: 15px;
+            font-size: 18px;
+        }
+
+        .timeline-item {
+            padding-left: 70px;
+            position: relative;
+            margin-bottom: 30px;
+        }
+
+        .timeline-item .step-number {
+            position: absolute;
+            left: 0;
+            top: 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="reading-progress" id="readingProgress"></div>
+
+    <div class="article-header">
+        <div class="article-title">
+            La Historia Detrás de las Familias:<br>
+            Un Viaje hacia la Prevención de Adicciones
+        </div>
+        <div class="article-subtitle">
+            Cuando los números cuentan historias humanas
+        </div>
+        <div class="article-meta">
+            Programa de Promoción de la Salud y Prevención de Adicciones<br>
+            Canarias, 2024-2025 • 31 Familias • Un Compromiso Compartido
+        </div>
+    </div>
+
+    <div class="story-container">
+
+        <div class="chapter">
+            <div class="chapter-number">Prólogo</div>
+            <div class="chapter-title">Una Mirada al Corazón de las Familias</div>
+            <div class="chapter-content">
+                <p>Detrás de cada estadística hay una familia. Detrás de cada número, hay padres que se preocupan, hijos que crecen, y hogares que intentan encontrar su equilibrio en un mundo complejo. Esta es la historia de 31 familias canarias que abrieron sus puertas y compartieron su realidad con nosotros.</p>
+                
+                <p>Durante meses, hemos trabajado con estudiantes de primaria y secundaria, así como con sus familias, en los centros educativos Nicolás Díaz Dorta y La Cuesta. No solo recogimos datos: escuchamos historias, observamos dinámicas, y descubrimos tanto fortalezas como desafíos que enfrentan estas familias cada día.</p>
+                
+                <p>Lo que vas a leer a continuación no es un informe técnico lleno de jerga académica. Es la historia real de lo que encontramos, contada de forma que cualquier persona pueda entenderla. Porque al final del día, todos somos parte de una familia, y todos podemos aprender de esta experiencia.</p>
+            </div>
+        </div>
+
+        <div class="chapter">
+            <div class="chapter-number">Capítulo 1</div>
+            <div class="chapter-title">El Panorama: 31 Familias, Múltiples Realidades</div>
+            <div class="chapter-content">
+                <p>Imagine un mosaico. Cada pieza tiene su color, su forma, su historia. Así son las 31 familias que participaron en nuestro programa. Algunas funcionan de maravilla, otras tienen sus luchas, y la mayoría está en algún punto intermedio: haciendo lo mejor que pueden con los recursos que tienen.</p>
+                
+                <p>Los números nos cuentan algo fascinante: <span class="stat-highlight">9 de cada 10 familias</span> tienen al menos un área donde podrían mejorar. No es una crítica, es una realidad. Ser padres es difícil. Criar hijos en el siglo XXI es aún más complejo. Y mantener una familia funcionando bien en todas las áreas es un desafío constante.</p>
+            </div>
+
+            <div class="pullquote">
+                El 90% de las familias mostraron al menos un área de funcionamiento problemático. Pero aquí está la buena noticia: identificar un problema es el primer paso para solucionarlo.
+            </div>
+
+            <div class="chapter-content">
+                <p>De estas 31 familias, encontramos que <span class="stat-highlight">9 familias (29%)</span> necesitan apoyo inmediato y prioritario. Son familias que están pasando por momentos difíciles y requieren intervención profesional pronto. Otras <span class="stat-highlight">10 familias (32%)</span> necesitan apoyo, pero no es urgente. Y hay <span class="stat-highlight">12 familias (39%)</span> que están haciendo un trabajo excelente y solo necesitan un poco de orientación preventiva para mantenerse en el buen camino.</p>
+            </div>
+
+            <div class="infobox success">
+                <div class="infobox-title">✓ La Buena Noticia</div>
+                <p>Casi 4 de cada 10 familias están funcionando muy bien. Tienen sus desafíos, como todos, pero en general están en una posición sólida. Estas familias son un ejemplo y un recurso valioso para la comunidad.</p>
+            </div>
+        </div>
+
+        <div class="chapter">
+            <div class="chapter-number">Capítulo 2</div>
+            <div class="chapter-title">Los Retos del Día a Día: ¿Qué Les Cuesta Más a las Familias?</div>
+            <div class="chapter-content">
+                <p>Si pudiéramos entrar en las casas de estas familias un martes cualquiera por la tarde, ¿qué veríamos? Probablemente lo mismo que vemos en la mayoría de los hogares: padres estresados tratando de llegar a todo, adolescentes que no quieren hablar de sus problemas, y momentos de tensión que nadie sabe muy bien cómo manejar.</p>
+
+                <p>Identificamos siete áreas clave del funcionamiento familiar, y en cada una encontramos historias diferentes:</p>
+            </div>
+
+            <div class="data-story">
+                <div class="data-story-title">📊 Lo Que los Datos Nos Revelan</div>
+                
+                <div class="timeline-item">
+                    <span class="step-number">1</span>
+                    <strong style="font-size: 18px; color: #e94560;">Manejo del Estrés: El Talón de Aquiles</strong>
+                    <p style="margin-top: 10px;"><span class="stat-highlight">19 familias (61%)</span> luchan con el estrés diario. Es el problema más común que encontramos. Piénsalo: trabajo, casa, hijos, facturas, tareas escolares... Todo se acumula. Y cuando los padres están estresados, afecta a toda la familia. Los niños lo sienten. El ambiente en casa cambia. Las pequeñas discusiones se convierten en grandes conflictos.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="step-number">2</span>
+                    <strong style="font-size: 18px; color: #e94560;">Comunicación: Cuando las Palabras No Fluyen</strong>
+                    <p style="margin-top: 10px;"><span class="stat-highlight">15 familias (48%)</span> tienen problemas de comunicación. No es que no se hablen, pero algo falla. Tal vez los adolescentes se cierran en su habitación. Tal vez los padres no saben cómo preguntar sin que parezca un interrogatorio. O quizás todos hablan, pero nadie escucha realmente.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="step-number">3</span>
+                    <strong style="font-size: 18px; color: #e94560;">Resolución de Problemas: Cuando No Sabemos Qué Hacer</strong>
+                    <p style="margin-top: 10px;"><span class="stat-highlight">14 familias (45%)</span> se sienten perdidas cuando hay que resolver problemas. Surge un conflicto y no saben cómo abordarlo. Se evita, se pospone, o se convierte en una discusión sin solución. Es como estar en un laberinto sin mapa.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="step-number">4</span>
+                    <strong style="font-size: 18px; color: #e94560;">Respuestas Afectivas: Los Sentimientos Que No Se Expresan</strong>
+                    <p style="margin-top: 10px;"><span class="stat-highlight">13 familias (42%)</span> tienen dificultades para expresar afecto y emociones. En algunas casas no se habla de sentimientos. En otras, las emociones explotan de forma inadecuada. El equilibrio es difícil de encontrar.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="step-number">5</span>
+                    <strong style="font-size: 18px; color: #e94560;">Roles: ¿Quién Hace Qué en Casa?</strong>
+                    <p style="margin-top: 10px;"><span class="stat-highlight">9 familias (29%)</span> tienen problemas con los roles familiares. Tal vez mamá hace todo y está agotada. O los roles no están claros y hay constantes negociaciones sobre quién debe hacer qué. A veces los hijos no tienen responsabilidades apropiadas para su edad.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="step-number">6</span>
+                    <strong style="font-size: 18px; color: #e94560;">Control de Conducta: Las Reglas del Juego</strong>
+                    <p style="margin-top: 10px;"><span class="stat-highlight">9 familias (29%)</span> luchan con establecer límites y normas. Algunos padres son demasiado estrictos, otros demasiado permisivos. Encontrar el equilibrio entre libertad y estructura es un desafío constante.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="step-number">7</span>
+                    <strong style="font-size: 18px; color: #e94560;">Involucramiento Afectivo: La Conexión Emocional</strong>
+                    <p style="margin-top: 10px;"><span class="stat-highlight">9 familias (29%)</span> muestran dificultades en cómo se involucran emocionalmente unos con otros. Puede ser demasiada implicación (sobreprotección) o muy poca (desconexión). El punto medio es delicado.</p>
+                </div>
+            </div>
+
+            <div class="infobox warning">
+                <div class="infobox-title">⚠️ La Cascada del Estrés</div>
+                <p>El estrés no manejado es como una piedra que cae en un estanque: crea ondas que afectan todo lo demás. Cuando los padres no manejan bien el estrés, afecta la comunicación. Cuando la comunicación falla, no se resuelven los problemas. Y cuando los problemas se acumulan, el estrés aumenta. Es un círculo que debemos romper.</p>
+            </div>
+        </div>
+
+        <div class="chapter">
+            <div class="chapter-number">Capítulo 3</div>
+            <div class="chapter-title">Todo Está Conectado: El Efecto Dominó Familiar</div>
+            <div class="chapter-content">
+                <p>Aquí es donde la historia se vuelve realmente interesante. Porque resulta que estos problemas no existen de forma aislada. Están todos conectados, como piezas de un rompecabezas complejo.</p>
+
+                <p>Descubrimos algo fascinante: las familias que luchan con la comunicación también tienden a tener problemas con casi todo lo demás. Es como si la comunicación fuera el pegamento que mantiene unida a una familia. Cuando ese pegamento se debilita, otras cosas empiezan a fallar también.</p>
+            </div>
+
+            <div class="pullquote">
+                La comunicación familiar es el hilo que une todo. Cuando se rompe ese hilo, se desata un efecto dominó que afecta el manejo del estrés, la resolución de problemas, y las conexiones emocionales.
+            </div>
+
+            <div class="chapter-content">
+                <p>Por ejemplo, encontramos que las familias con problemas de comunicación tenían una probabilidad del 87% de también tener problemas para manejar el estrés. ¿Por qué? Porque cuando no puedes hablar abiertamente sobre lo que te agobia, ese estrés se queda dentro, acumulándose como una olla a presión.</p>
+
+                <p>Y hay más: la comunicación también está fuertemente conectada con cómo la familia resuelve problemas (correlación del 81%) y con las respuestas afectivas (correlación del 87%). Tiene sentido, ¿verdad? Si no puedes hablar de los problemas, no puedes resolverlos. Si no puedes expresar lo que sientes, esas emociones se quedan atrapadas.</p>
+            </div>
+
+            <div class="data-story">
+                <div class="data-story-title">🔗 Las Conexiones Más Fuertes</div>
+                <ul class="narrative-list">
+                    <li><strong>Comunicación y Manejo de Estrés (87%):</strong> Las familias que hablan abiertamente manejan mejor el estrés. Las que no hablan, sufren en silencio.</li>
+                    
+                    <li><strong>Comunicación y Respuestas Afectivas (87%):</strong> Expresar sentimientos requiere comunicación. Sin ella, las emociones se quedan sin salida.</li>
+                    
+                    <li><strong>Comunicación y Resolución de Problemas (81%):</strong> No puedes resolver juntos lo que no puedes discutir juntos.</li>
+                    
+                    <li><strong>Roles y Control de Conducta (80%):</strong> Cuando todos saben qué se espera de ellos, es más fácil mantener el orden y las normas.</li>
+                    
+                    <li><strong>Respuestas Afectivas y Manejo de Estrés (79%):</strong> Poder expresar y recibir afecto ayuda a manejar mejor las tensiones diarias.</li>
+                </ul>
+            </div>
+
+            <div class="infobox">
+                <div class="infobox-title">💡 ¿Qué Significa Esto en la Práctica?</div>
+                <p>Significa que si ayudamos a una familia a mejorar su comunicación, probablemente veremos mejoras en muchas otras áreas. No necesitamos arreglar todo por separado. Mejorar la comunicación puede ser la llave que abre muchas puertas.</p>
+            </div>
+        </div>
+
+        <div class="chapter">
+            <div class="chapter-number">Capítulo 4</div>
+            <div class="chapter-title">¿Por Dónde Empezamos? Estableciendo Prioridades</div>
+            <div class="chapter-content">
+                <p>Con 31 familias, cada una con sus propios desafíos, surge una pregunta inevitable: ¿por dónde empezamos? No podemos ayudar a todos al mismo tiempo con la misma intensidad. Necesitamos ser estratégicos.</p>
+
+                <p>Por eso clasificamos a las familias en tres grupos, según la urgencia de sus necesidades:</p>
+            </div>
+
+            <div class="data-story">
+                <div class="data-story-title">🎯 Los Tres Niveles de Prioridad</div>
+                
+                <div class="infobox alert" style="margin-bottom: 30px;">
+                    <div class="infobox-title">🚨 Prioridad Alta: Intervención Urgente</div>
+                    <p><span class="stat-highlight">9 familias (29%)</span> necesitan apoyo profesional inmediato. Estas son familias donde varios aspectos del funcionamiento familiar están comprometidos. No es que sean "malas familias" - simplemente están atravesando momentos muy difíciles y necesitan ayuda profesional ahora, no después.</p>
+                    <p style="margin-top: 15px;"><strong>Qué van a recibir:</strong> Sesiones individuales intensivas con profesionales especializados, talleres específicos para sus necesidades, y seguimiento cercano durante todo el programa.</p>
+                </div>
+
+                <div class="infobox warning" style="margin-bottom: 30px;">
+                    <div class="infobox-title">⚠️ Prioridad Media: Apoyo Preventivo</div>
+                    <p><span class="stat-highlight">10 familias (32%)</span> están en una zona intermedia. Tienen algunos desafíos, pero no son urgentes. Con el apoyo adecuado ahora, podemos prevenir que estos problemas se conviertan en crisis más adelante.</p>
+                    <p style="margin-top: 15px;"><strong>Qué van a recibir:</strong> Talleres grupales, sesiones de orientación familiar, y recursos prácticos que pueden aplicar en casa.</p>
+                </div>
+
+                <div class="infobox success">
+                    <div class="infobox-title">✓ Prioridad Baja: Mantenimiento y Refuerzo</div>
+                    <p><span class="stat-highlight">12 familias (39%)</span> están haciendo un excelente trabajo. Esto no significa que sean perfectas - ninguna familia lo es. Pero tienen las herramientas y la dinámica necesaria para manejar bien los desafíos normales de la vida familiar.</p>
+                    <p style="margin-top: 15px;"><strong>Qué van a recibir:</strong> Información preventiva, acceso a recursos comunitarios, y reconocimiento de sus fortalezas. También pueden servir como "familias mentoras" para otras que están luchando más.</p>
+                </div>
+            </div>
+
+            <div class="chapter-content">
+                <p>Esta clasificación no es una etiqueta permanente. Las familias pueden moverse entre categorías. Una familia que hoy necesita apoyo urgente puede, con la intervención adecuada, estar funcionando muy bien en seis meses. Y una familia que hoy está bien podría enfrentar una crisis inesperada y necesitar más apoyo temporalmente.</p>
+
+                <p>Lo importante es que cada familia reciba exactamente lo que necesita, cuando lo necesita.</p>
+            </div>
+        </div>
+
+        <div class="chapter">
+            <div class="chapter-number">Capítulo 5</div>
+            <div class="chapter-title">Del Diagnóstico a la Acción: Nuestro Plan de Intervención</div>
+            <div class="chapter-content">
+                <p>Identificar problemas es importante, pero no es suficiente. La pregunta real es: ¿qué vamos a hacer al respecto?</p>
+
+                <p>Basándonos en lo que aprendimos de estas 31 familias, diseñamos un plan de intervención integral. No es un plan genérico que se aplica igual a todos. Es un enfoque personalizado que reconoce que cada familia es única.</p>
+            </div>
+
+            <div class="data-story">
+                <div class="data-story-title">🛠️ Las Intervenciones Necesarias</div>
+                <p style="margin-bottom: 25px;">Aquí está el desglose de qué tipo de apoyo necesita cada grupo de familias:</p>
+
+                <div class="timeline-item">
+                    <span class="step-number">1</span>
+                    <strong style="font-size: 18px; color: #e94560;">Talleres de Comunicación Familiar</strong>
+                    <p style="margin-top: 10px;"><span class="stat-highlight">23 familias</span> participarán en estos talleres. ¿Por qué tantas? Porque como vimos, la comunicación es la base de todo lo demás. Aprenderán técnicas prácticas: cómo hacer preguntas abiertas, cómo escuchar activamente, cómo expresar sentimientos sin culpar, y cómo crear espacios seguros para conversaciones difíciles.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="step-number">2</span>
+                    <strong style="font-size: 18px; color: #e94560;">Programas de Manejo del Estrés</strong>
+                    <p style="margin-top: 10px;"><span class="stat-highlight">22 familias</span> necesitan ayuda con el estrés. No vamos a eliminar el estrés de sus vidas - eso es imposible. Pero sí les daremos herramientas concretas: técnicas de relajación, estrategias de organización del tiempo, métodos para identificar y reducir fuentes innecesarias de estrés, y formas de apoyarse mutuamente cuando la presión aumenta.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="step-number">3</span>
+                    <strong style="font-size: 18px; color: #e94560;">Entrenamiento en Resolución de Problemas</strong>
+                    <p style="margin-top: 10px;"><span class="stat-highlight">19 familias</span> aprenderán un método estructurado para resolver problemas: identificar el problema real (no solo los síntomas), generar opciones, evaluar consecuencias, tomar decisiones en conjunto, y revisar resultados. Convertiremos el caos en un proceso manejable.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="step-number">4</span>
+                    <strong style="font-size: 18px; color: #e94560;">Trabajo en Expresión Emocional</strong>
+                    <p style="margin-top: 10px;"><span class="stat-highlight">18 familias</span> trabajarán en cómo expresar y responder a las emociones. Practicarán el lenguaje emocional, aprenderán a validar sentimientos (incluso cuando no estén de acuerdo), y descubrirán formas saludables de expresar afecto y preocupación.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="step-number">5</span>
+                    <strong style="font-size: 18px; color: #e94560;">Clarificación de Roles y Responsabilidades</strong>
+                    <p style="margin-top: 10px;"><span class="stat-highlight">15 familias</span> necesitan ayuda para definir quién hace qué. Crearán "contratos familiares" claros, asignarán responsabilidades apropiadas según la edad, y establecerán expectativas realistas para cada miembro de la familia.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="step-number">6</span>
+                    <strong style="font-size: 18px; color: #e94560;">Sesiones sobre Normas y Límites</strong>
+                    <p style="margin-top: 10px;"><span class="stat-highlight">14 familias</span> trabajarán en establecer reglas claras, consistentes y apropiadas. No se trata de ser más estrictos o más permisivos, sino de encontrar el equilibrio correcto para cada familia y cada etapa del desarrollo de los hijos.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="step-number">7</span>
+                    <strong style="font-size: 18px; color: #e94560;">Equilibrio en el Involucramiento Emocional</strong>
+                    <p style="margin-top: 10px;"><span class="stat-highlight">13 familias</span> aprenderán a encontrar el punto medio entre estar demasiado implicados (sobreprotección que impide independencia) y muy poco implicados (distancia que crea desconexión). Es un equilibrio delicado pero esencial.</p>
+                </div>
+            </div>
+
+            <div class="pullquote">
+                No estamos aquí para juzgar a las familias. Estamos aquí para equiparlas con herramientas, conocimientos y apoyo para que puedan prosperar.
+            </div>
+
+            <div class="chapter-content">
+                <p>Todas estas intervenciones sucederán a lo largo de 10 meses, desde enero hasta octubre de 2025. No es un proceso rápido, pero sí sostenible. Los cambios reales en las dinámicas familiares toman tiempo.</p>
+
+                <p>Y lo más importante: estas intervenciones no se dan en silos separados. Una familia puede estar en el taller de comunicación mientras también recibe apoyo individualizado para el manejo del estrés. Todo está diseñado para trabajar en conjunto.</p>
+            </div>
+        </div>
+
+        <div class="chapter">
+            <div class="chapter-number">Epílogo</div>
+            <div class="chapter-title">El Camino por Delante: Esperanza y Compromiso</div>
+            <div class="chapter-content">
+                <p>Esta historia no termina aquí. De hecho, apenas está comenzando.</p>
+
+                <p>Las 31 familias que conocimos en este análisis son solo el principio. Son las pioneras de un programa que tiene el potencial de transformar no solo sus vidas, sino también la de toda nuestra comunidad.</p>
+
+                <p>¿Por qué nos importa tanto el funcionamiento familiar en un programa de prevención de adicciones? Porque los estudios nos muestran, una y otra vez, que las familias fuertes y funcionales son el factor protector más poderoso contra las adicciones. Un adolescente que puede hablar con sus padres sobre sus problemas tiene menos probabilidades de buscar escape en las drogas. Un niño que vive en un hogar donde se manejan bien el estrés y los conflictos aprende esas mismas habilidades.</p>
+            </div>
+
+            <div class="infobox success">
+                <div class="infobox-title">🎯 Nuestra Meta Final</div>
+                <p>Al final de este programa, esperamos ver:</p>
+                <ul class="narrative-list">
+                    <li>Familias que se comunican más abierta y efectivamente</li>
+                    <li>Padres con mejores herramientas para manejar el estrés diario</li>
+                    <li>Hogares donde los problemas se resuelven juntos, no se evitan o explotan</li>
+                    <li>Niños y adolescentes que se sienten escuchados, apoyados y conectados</li>
+                    <li>Una reducción significativa en los factores de riesgo de adicciones</li>
+                </ul>
+            </div>
+
+            <div class="chapter-content">
+                <p>Pero más allá de las métricas y los objetivos, lo que realmente esperamos es ver familias más felices. Familias donde los miembros disfrutan estar juntos, donde hay risas además de responsabilidades, donde los desafíos se enfrentan como equipo.</p>
+
+                <p>Porque al final del día, eso es lo que realmente importa: no crear familias perfectas (que no existen), sino familias resilientes, conectadas y capaces de navegar juntas las tormentas de la vida.</p>
+            </div>
+
+            <div class="pullquote">
+                Cada familia que fortalecemos hoy es una inversión en un futuro más saludable para toda nuestra comunidad.
+            </div>
+        </div>
+
+        <div class="voices-section">
+            <div class="voices-title">Reflexiones del Equipo</div>
+            
+            <div class="voice-card">
+                <div class="voice-quote">
+                "Lo más revelador de este estudio no fue descubrir problemas, sino reconocer la voluntad y el coraje de estas familias para trabajar en ellos. Cada una de las 31 familias que participó está diciendo: 'Queremos hacerlo mejor.' Eso ya es un gran primer paso."
+                </div>
+                <div class="voice-attribution">— Equipo de Investigación</div>
+            </div>
+
+            <div class="voice-card">
+                <div class="voice-quote">
+                "La prevención de adicciones comienza en casa. No con conferencias ni amenazas, sino con conexiones genuinas, comunicación abierta y apoyo incondicional. Eso es exactamente lo que estamos tratando de fortalecer."
+                </div>
+                <div class="voice-attribution">— Coordinación del Programa</div>
+            </div>
+
+            <div class="voice-card">
+                <div class="voice-quote">
+                "Trabajar con familias nos recuerda constantemente que no existen las soluciones mágicas. Lo que funciona para una familia puede no funcionar para otra. Por eso nuestro enfoque es personalizado, flexible y respetuoso con la realidad única de cada hogar."
+                </div>
+                <div class="voice-attribution">— Equipo de Intervención</div>
+            </div>
+        </div>
+
+        <div class="comments-section">
+            <div class="comments-title">💬 Comentarios</div>
+            
+            <div class="comment-form">
+                <div class="success-message" id="successMessage">
+                    ✅ Comentario guardado correctamente
+                </div>
+                <textarea 
+                    id="commentTextarea" 
+                    class="comment-textarea" 
+                    placeholder="Escribe tu comentario aquí..."
+                ></textarea>
+                <button onclick="submitComment()" class="comment-submit" id="submitButton">
+                    Enviar Comentario
+                </button>
+            </div>
+
+            <div class="comments-list" id="commentsList">
+                <div class="loading-message">Cargando comentarios...</div>
+            </div>
+        </div>
+
+        <div class="story-footer">
+            <p><strong>Programa de Promoción de la Salud y Prevención de Adicciones</strong></p>
+            <p>Centros Educativos Nicolás Díaz Dorta y La Cuesta</p>
+            <p>Canarias, España • 2024-2025</p>
+            <p style="margin-top: 20px; font-size: 12px; opacity: 0.7;">
+                Este informe narrativo está basado en el análisis cuantitativo del funcionamiento familiar de 31 familias participantes,<br>
+                utilizando la escala EF-FAD (Escala de Funcionamiento Familiar) y complementado con evaluaciones adicionales.
+            </p>
+        </div>
+
+    </div>
+
+    <script>
+        // Barra de progreso de lectura
+        window.addEventListener('scroll', function() {
+            const windowHeight = window.innerHeight;
+            const documentHeight = document.documentElement.scrollHeight;
+            const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+            const scrollPercent = (scrollTop / (documentHeight - windowHeight)) * 100;
+            
+            document.getElementById('readingProgress').style.width = scrollPercent + '%';
+        });
+
+        // Animación suave al hacer scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // SISTEMA DE COMENTARIOS
+        
+        // ⚠️ PEGA AQUÍ TU NUEVA URL DEL DEPLOYMENT (terminada en /exec)
+        // Ejemplo: const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbw1RM2oM1sL1rg6FJ_1v_7GajteoIeTjnEHGCaZD-w3zEBu0sBJk9LrNFN9rqcJhCf9/exec';
+        const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbw1RM2oM1sL1rg6FJ_1v_7GajteoIeTjnEHGCaZD-w3zEBu0sBJk9LrNFN9rqcJhCf9/exec';
+        
+        // ID único de este dashboard
+        const DASHBOARD_ID = 'fad';
+
+        // Cargar comentarios al inicio
+        document.addEventListener('DOMContentLoaded', function() {
+            loadComments();
+        });
+
+        // Función para cargar comentarios desde Google Sheets
+        async function loadComments() {
+            const commentsList = document.getElementById('commentsList');
+            
+            // Validación básica para advertir si no se ha configurado la URL
+            if (SCRIPT_URL === 'AQUÍ_VA_TU_URL_DE_APPS_SCRIPT') {
+                console.warn('URL del script no configurada');
+                return;
+            }
+
+            try {
+                const response = await fetch(SCRIPT_URL + '?action=get&dashboardId=' + DASHBOARD_ID);
+                const data = await response.json();
+                
+                if (data.comments && data.comments.length > 0) {
+                    commentsList.innerHTML = '';
+                    data.comments.forEach(comment => {
+                        const commentElement = createCommentElement(comment);
+                        commentsList.appendChild(commentElement);
+                    });
+                } else {
+                    commentsList.innerHTML = '<div class="no-comments">Aún no hay comentarios. ¡Sé el primero en comentar!</div>';
+                }
+            } catch (error) {
+                console.error('Error al cargar comentarios:', error);
+                commentsList.innerHTML = '<div class="error-message">Error al cargar comentarios. Por favor, intenta de nuevo más tarde.</div>';
+            }
+        }
+
+        // Función para crear elemento HTML de comentario
+        function createCommentElement(comment) {
+            const div = document.createElement('div');
+            div.className = 'comment-item';
+            
+            const dateDiv = document.createElement('div');
+            dateDiv.className = 'comment-date';
+            dateDiv.textContent = comment.date;
+            
+            const textDiv = document.createElement('div');
+            textDiv.className = 'comment-text';
+            textDiv.textContent = comment.text;
+            
+            div.appendChild(dateDiv);
+            div.appendChild(textDiv);
+            
+            return div;
+        }
+
+        // Función para enviar comentario
+        async function submitComment() {
+            const textarea = document.getElementById('commentTextarea');
+            const submitButton = document.getElementById('submitButton');
+            const successMessage = document.getElementById('successMessage');
+            const commentText = textarea.value.trim();
+            
+            if (SCRIPT_URL === 'AQUÍ_VA_TU_URL_DE_APPS_SCRIPT') {
+                alert('Falta configurar la URL del script en el código HTML');
+                return;
+            }
+
+            if (!commentText) {
+                alert('Por favor, escribe un comentario antes de enviar.');
+                return;
+            }
+            
+            // Deshabilitar botón mientras se envía
+            submitButton.disabled = true;
+            submitButton.textContent = 'Enviando...';
+            
+            try {
+                // CAMBIO REALIZADO: Usamos text/plain para evitar el bloqueo CORS
+                const response = await fetch(SCRIPT_URL, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'text/plain;charset=utf-8', 
+                    },
+                    body: JSON.stringify({
+                        action: 'add',
+                        dashboardId: DASHBOARD_ID,
+                        comment: commentText
+                    })
+                });
+                
+                const data = await response.json();
+                
+                if (data.success) {
+                    // Mostrar mensaje de éxito
+                    successMessage.style.display = 'block';
+                    setTimeout(() => {
+                        successMessage.style.display = 'none';
+                    }, 3000);
+                    
+                    // Limpiar textarea
+                    textarea.value = '';
+                    
+                    // Recargar comentarios
+                    loadComments();
+                } else {
+                    alert('Error al guardar el comentario. Por favor, intenta de nuevo.');
+                }
+            } catch (error) {
+                console.error('Error al enviar comentario:', error);
+                alert('Error al enviar el comentario. Por favor, verifica tu conexión e intenta de nuevo.');
+            } finally {
+                // Rehabilitar botón
+                submitButton.disabled = false;
+                submitButton.textContent = 'Enviar Comentario';
+            }
+        }
+
+        // Permitir enviar con Ctrl+Enter o Cmd+Enter
+        document.getElementById('commentTextarea').addEventListener('keydown', function(e) {
+            if ((e.ctrlKey || e.metaKey) && e.key === 'Enter') {
+                submitComment();
+            }
+        });
+    </script>
+</body>
+</html>
